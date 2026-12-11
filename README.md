@@ -1,3 +1,19 @@
+> **项目主页 / 股鉴公开实验：[aileishao.com](https://aileishao.com) ｜ [股鉴模拟盘](https://aileishao.com/gujian/)**
+>
+> 这个仓库是从「股鉴」项目抽出的 A 股数据基础设施：**多源实时行情容错** + **通达信本地日线解析**。
+> 股鉴用真实行情跑模拟交易：固定规则、每天自动买卖、滑点/费用/盈亏全程留痕。
+> 模拟实验，不构成投资建议。
+
+## 相关入口
+
+- [股鉴公开大屏](https://aileishao.com/gujian/)：每天模拟买卖记录、持仓、盈亏
+- [项目记录](https://aileishao.com/writing/gujian-2026.html)：一个人做 A 股模拟盘的 30 天
+- [五元股实验](https://aileishao.com/writing/gujian-five-yuan.html)：269,972 个样本 + 回测
+- [个人主页](https://aileishao.com/)
+
+---
+
+
 # 股鉴 · 数据工具集（gujian-data）
 
 > 从「股鉴」项目抽出的 A 股数据基础设施：**多源实时行情容错** + **通达信本地日线解析**。
