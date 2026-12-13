@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "gujian-data"
-version = "0.1.0"
+version = "0.1.1"
 description = "A 股实时行情多源容错 + 通达信本地日线解析（从股鉴项目抽取）"
 readme = "README.md"
 requires-python = ">=3.10"
