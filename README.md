@@ -135,7 +135,7 @@ python examples/local_day.py 600519 # 读本地通达信日线
 ```
 
 ```bash
-set GUJIAN_TDX_HOME=D:\tdx\lday     # Windows
+set GUJIAN_TDX_HOME=D:\tdx          # Windows（根目录，下面有 sh/sz/bj）
 export GUJIAN_TDX_HOME=/data/tdx    # Linux/macOS
 ```
 
@@ -187,7 +187,7 @@ python -m unittest discover -s tests -p "test_*.py"
 - [x] 多源行情容错 + 失败冷却
 - [x] 通达信 `.day` 解析 / 复权 / 指数
 - [x] 文档与验证记录
-- [ ] 更完整的数据字典与示例
+- [x] 更完整的数据字典与示例
 - [ ] 可复现的样例数据（不含受限行情）
 - [ ] 更多交易所/品种适配（按需求）
 
