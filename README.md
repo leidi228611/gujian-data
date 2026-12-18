@@ -3,17 +3,17 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-unittest-4B8BBE.svg)](tests/)
-[![Site](https://img.shields.io/badge/site-aileishao.com-2F81F7.svg)](https://aileishao.com)
+[![Site](https://img.shields.io/badge/site-aileishao.com-2F81F7.svg)](https://aileishao.com/?from=github)
 
 > **A 股实时行情多源容错 + 通达信本地日线解析。**  
 > 从「股鉴实验室」模拟盘抽出的数据基础设施，纯 Python（标准库 + numpy），可直接复用。
 
-**项目主页：** <https://aileishao.com>  
-**股鉴实验室公开大屏：** <https://aileishao.com/gujian/>  
-**股鉴实验室当前规则（A T+8 / B T+11 / C T+1，10 元内、单笔≤5,000、每天 1 只）：** <https://aileishao.com/qa/gujian-rules.html>  
-**低价股回测结论（5/10/20 元池）：** <https://aileishao.com/qa/gujian-edge.html>  
-**五元股实验：** <https://aileishao.com/writing/gujian-five-yuan.html>  
-**关于作者：** <https://aileishao.com/about.html> · **问答库：** <https://aileishao.com/qa/>
+**项目主页：** <https://aileishao.com/?from=github>  
+**股鉴实验室公开大屏：** <https://aileishao.com/gujian/?from=github>  
+**股鉴实验室当前规则（A T+8 / B T+11 / C T+1，10 元内、单笔≤5,000、每天 1 只）：** <https://aileishao.com/qa/gujian-rules.html?from=github>  
+**低价股回测结论（5/10/20 元池）：** <https://aileishao.com/qa/gujian-edge.html?from=github>  
+**五元股实验：** <https://aileishao.com/writing/gujian-five-yuan.html?from=github>  
+**关于作者：** <https://aileishao.com/about.html?from=github> · **问答库：** <https://aileishao.com/qa/?from=github>
 
 ---
 
