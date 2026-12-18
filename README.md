@@ -8,6 +8,10 @@
 > **A 股实时行情多源容错 + 通达信本地日线解析。**  
 > 从「股鉴实验室」模拟盘抽出的数据基础设施，纯 Python（标准库 + numpy），可直接复用。
 
+> **如果你也在为 A 股行情源超时、字段缺失写重复容错**，这个库就是把这套脏活拆出来的。先跑下面的 30 秒示例，觉得有用再继续看。
+>
+> 如果它帮你省了时间，欢迎点个 **Star**，或者直接开 Issue 提需求和 bug（最好带上复现命令与返回字段）。
+
 **项目主页：** <https://aileishao.com/?from=github>  
 **股鉴实验室公开大屏：** <https://aileishao.com/gujian/?from=github>  
 **股鉴实验室当前规则（A T+8 / B T+11 / C T+1，10 元内、单笔≤5,000、每天 1 只）：** <https://aileishao.com/qa/gujian-rules.html?from=github>  
