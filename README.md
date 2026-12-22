@@ -14,7 +14,7 @@
 
 **项目主页：** <https://aileishao.com/?from=github>  
 **股鉴实验室公开大屏：** <https://aileishao.com/gujian/?from=github>  
-**股鉴实验室当前规则（A T+8 / B T+11 / C T+1，10 元内、单笔≤5,000、每天 1 只）：** <https://aileishao.com/qa/gujian-rules.html?from=github>  
+**股鉴实验室当前规则（2026-12-22 更新：A T+8/8 槽；B T+11/11 槽并加 20 日均振幅≥2.5% 过滤；A/B 单笔≤5,000、每天最多 1 只；C T+1/1 槽/本金 4,000 并暂停新买入；D 不变）：** <https://aileishao.com/qa/gujian-rules.html?from=github>  
 **低价股回测结论（5/10/20 元池）：** <https://aileishao.com/qa/gujian-edge.html?from=github>  
 **五元股实验：** <https://aileishao.com/writing/gujian-five-yuan.html?from=github>  
 **关于作者：** <https://aileishao.com/about.html?from=github> · **问答库：** <https://aileishao.com/qa/?from=github>
