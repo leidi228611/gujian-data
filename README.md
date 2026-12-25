@@ -10,7 +10,7 @@
 
 > **如果你也在为 A 股行情源超时、字段缺失写重复容错**，这个库就是把这套脏活拆出来的。先跑下面的 30 秒示例，觉得有用再继续看。
 >
-> 如果它帮你省了时间，欢迎点个 **Star**，或者直接开 Issue 提需求和 bug（最好带上复现命令与返回字段）。
+> 如果它帮你省了时间，欢迎点个 **Star**；想交流使用场景，可以去 [Discussions](https://github.com/leidi228611/gujian-data/discussions)；遇到 bug 或需求，直接开 Issue（最好带上复现命令与返回字段）。
 
 **项目主页：** <https://aileishao.com/?from=github>  
 **股鉴实验室公开大屏：** <https://aileishao.com/gujian/?from=github>  
